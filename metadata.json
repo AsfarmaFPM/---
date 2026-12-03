@@ -1,0 +1,6 @@
+{
+  "name": "Карведилол — Клиническое досье",
+  "description": "Интерактивный обзор двух десятилетий клинических исследований карведилола в кардиологии, диабетологии и гепатологии с голосовой озвучкой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
